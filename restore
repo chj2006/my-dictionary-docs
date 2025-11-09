@@ -1,0 +1,1165 @@
+[33mcommit 12cf5de1a8473c9b3a01a07f2ab46814dbecd9aa[m[33m ([m[1;36mHEAD -> [m[1;32mmaster[m[33m, [m[1;33mtag: v0.19.1[m[33m, [m[1;31morigin/master[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Author: Ian Torres <iantorres@outlook.com>
+Date:   Wed Mar 12 15:30:20 2025 -0300
+
+    Fix GitHub pages (#191)
+    
+    * Fix GitHub pages
+    
+    As `peaceiris/actions-gh-pages` README describes, the `permissions / contents / write` definition is required. In other hand, without that, the step will fail. Also a jump to the version 4 is recommended. Basically because i did a test and previous version, as-is doesn't work.
+    
+    * Space for testing
+    
+    * switch to ubunto for documentation workflow
+    
+    * build test without publish
+    
+    * try again
+    
+    * add tag restriction and pages back
+    
+    ---------
+    
+    Co-authored-by: Lars Melchior <TheLartians@users.noreply.github.com>
+    Co-authored-by: Lars Melchior <lars.melchior@gmail.com>
+
+[33mcommit 5115efe66a630f1b25fe51742a7a484e08d0a365[m[33m ([m[1;33mtag: v0.19.0[m[33m)[m
+Author: Max Bretschneider <54221876+brtmax@users.noreply.github.com>
+Date:   Sun Dec 22 11:47:15 2024 +0100
+
+    Fix fmt dependency version mismatch in CMakeLists.txt (#194)
+    
+    * Fix fmt dependency version mismatch in CMakeLists.txt
+    
+    * trigger ci?
+    
+    ---------
+    
+    Co-authored-by: Lars Melchior <lars.melchior@gmail.com>
+
+[33mcommit cc129789319386928df480aaf8a9e655941d6be3[m
+Author: sguruswamy-more <155405643+sguruswamy-more@users.noreply.github.com>
+Date:   Fri Oct 18 12:11:21 2024 -0700
+
+    Updated CPM to 0.40.2 (#193)
+
+[33mcommit e6920f7c1227dec99015e118386ac918ee12622b[m
+Author: PaulXiCao <25491255+PaulXiCao@users.noreply.github.com>
+Date:   Fri Jun 7 18:32:16 2024 +0200
+
+    Update CPM.cmake to version 0.39.0 (#189)
+
+[33mcommit 74fd5a2ff86090cc95879de5f8cb15907c7ca08c[m
+Author: Volodymyr <58738099+Gerodote@users.noreply.github.com>
+Date:   Sun Apr 21 22:40:54 2024 +0000
+
+    update StableCoder/cmake-scripts version (#187)
+    
+    additional info:
+    https://github.com/StableCoder/cmake-scripts/releases
+    https://github.com/StableCoder/cmake-scripts/issues/50
+
+[33mcommit 9f4867aa5e517368dfa8b82caee9c87c977948db[m
+Author: Ian <111059524+zen-is@users.noreply.github.com>
+Date:   Sun Apr 7 13:32:20 2024 -0400
+
+    Upgrade fmt version from 9.1.0 to 10.2.1 (#185)
+    
+    * Bump fmt 9.1.0 to 10.2.1
+    
+    * trigger CI
+    
+    ---------
+    
+    Co-authored-by: Lars Melchior <lars.melchior@gmail.com>
+
+[33mcommit 57d0b4dfc8db967030e0760ddd2b37a3faaf4870[m
+Author: Krishna Parmar <99113843+kparmar09@users.noreply.github.com>
+Date:   Sun Nov 19 16:49:51 2023 +0530
+
+    Update about.dox (#183)
+
+[33mcommit 776d4f36be8fc6e855179405f9f75e78c38955e4[m[33m ([m[1;33mtag: v0.18.0[m[33m)[m
+Author: Tobias Schmidl <schtobia@users.noreply.github.com>
+Date:   Mon Sep 18 16:20:20 2023 +0200
+
+    Added a download status (#171)
+    
+    * bump the version of CPM to 0.38.1
+    
+    * feature: added CPM download status
+    
+    This is very useful in shaky network solutions. We want both a success
+    and a failure message, to determine if the download was successful.
+    
+    * feature: compare CPM against a given checksum
+    
+    This is more comprehensive than just comparing against an empty file.
+    
+    * bump the version of Ccache.cmake to 1.2.4
+    
+    * bump the version of StableCoder/cmake-scripts to 23.04
+    
+    * update to use new get_cpm.cmake script
+    
+    ---------
+    
+    Co-authored-by: Lars Melchior <lars.melchior@gmail.com>
+
+[33mcommit f0b5bdb1f5c638c7c4c957d626dc9a3460a452e5[m
+Author: Long Deng <37360259+ldeng-ustc@users.noreply.github.com>
+Date:   Sun Mar 5 21:06:43 2023 +0800
+
+    Fix inconsistent fmt version (#167)
+    
+    fmt version is still 8.1.1 in `DEPENDENCIES` of `packageProject`, update it to 9.1.0
+
+[33mcommit 84ed75ca7db28672a29d865382389ad3e0f03f8a[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Fri Feb 3 18:38:14 2023 +0100
+
+    Update CPM.cmake (#164)
+
+[33mcommit ab5c08abed71ac2d43723a91cebc1588e68df250[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Fri Feb 3 18:31:28 2023 +0100
+
+    Update fmt and doctest (#163)
+    
+    * update dependencies
+    
+    * update cache version used
+    
+    * update checkout version used
+
+[33mcommit a13bc56bcbe8852cb39b205fc30d04d995a25da8[m
+Author: Stefan Isak <isakhandy@gmail.com>
+Date:   Thu Oct 20 10:55:20 2022 +0200
+
+    Fix minor spelling error (#159)
+
+[33mcommit 79f4345a26439aa0dfce73e7df2170888b2d2fda[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Tue Oct 4 12:25:58 2022 +0200
+
+    Lock clang-format version (#158)
+    
+    * install clang-format using pip
+    
+    * update readme to include note on installation of format dependencies
+
+[33mcommit d5fc3051a5b1bf0ced5dcf44372728a962ded840[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Tue Jul 26 20:46:20 2022 +0200
+
+    Added star history for this and other starters (#156)
+
+[33mcommit 01fea5c331ce5a79cd8c6d44e9a1ea853f0a1b2f[m
+Author: yangliz5 <li002252@umn.edu>
+Date:   Mon Jun 27 16:22:14 2022 -0500
+
+    remove duplicate build_type (#155)
+
+[33mcommit f0fe8d1cf6d60158720b10d67c16b4c582ed2176[m
+Author: Bongani Mbigi <bongani-m@users.noreply.github.com>
+Date:   Sun Mar 27 07:48:05 2022 -0500
+
+    Updated m.css dependency (#151)
+    
+    currently m.css commit hash will cause errors found in issue #126. Updating to the latest has fixes these problems
+    
+    correct hash
+
+[33mcommit b3007ae14ad0d03d3e06a3631483b44891e04179[m
+Author: Claus Klein <claus.klein@arcormail.de>
+Date:   Wed Mar 23 12:52:34 2022 +0100
+
+    modernize cmake packages (#149)
+
+[33mcommit 2b5d0934c1a41c996e05d9ca5abd812f7ec6c2e1[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Fri Oct 22 09:07:59 2021 +0200
+
+    Revert "Changed 'No' to 'false' in .clang-format (#141)" (#145)
+
+[33mcommit e0bf3f59d1d3148c3a1ee97eb625d0ee7429dd3b[m
+Author: Dominic <dominicdinser@gmail.com>
+Date:   Sun Oct 17 21:10:52 2021 +0200
+
+    Use ${PROJECT_NAME} instead of writing projectname multiple times (#134)
+    
+    * Remove duplicate mentions of project name and replaced it with ${PROJECT_NAME} variable
+    
+    Update CMakeLists.txt
+    
+    * Added ${CMAKE_PROJECT_NAME}
+    
+    * reverted usage of  to Greeter and ran fix-format
+    
+    * Update test/CMakeLists.txt
+    
+    Co-authored-by: Dominic Dinser <dominic.dinser@leica-geosystems.com>
+    Co-authored-by: Lars Melchior <TheLartians@users.noreply.github.com>
+
+[33mcommit 69320a663b5426170613758684eb0cf7abecb306[m
+Author: Michael Scofield <mscofield0@tutanota.com>
+Date:   Sun Oct 17 19:50:25 2021 +0200
+
+    Updated PackageProject.cmake to 1.8.0 (#143)
+
+[33mcommit d07c18e2b2f888249b5af3b0d7594d3c1e6b3b85[m
+Author: giacomo-b <38355805+giacomo-b@users.noreply.github.com>
+Date:   Sat Oct 9 02:08:32 2021 -0700
+
+    Changed 'No' to 'false' in .clang-format (#141)
+
+[33mcommit b34749255e92c6841c9febc4c3597b137efa2be2[m
+Author: Vanessasaurus <814322+vsoch@users.noreply.github.com>
+Date:   Sun Jun 6 14:36:35 2021 -0600
+
+    Add note to README to update workflow triggers (#128)
+
+[33mcommit acab9a3b7835a7bfed8c3991e78e29a237e8822b[m[33m ([m[1;33mtag: v0.17.3[m[33m)[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Mon Apr 26 11:18:47 2021 +0200
+
+    Fix MSVC permissive flags (#123)
+    
+    Fixes #122.
+
+[33mcommit 60769908b67fc9b34848e941314622209c8fb21a[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Fri Apr 2 10:39:41 2021 +0200
+
+    Add related projects and alternatives section to readme (#120)
+    
+    * replace coming soon with similar projects section
+    
+    * rename to related projects and alternatives and add pvs project
+    
+    * add punctuation
+
+[33mcommit 742110856c29224bfd576603d9d490ccd4f6b4d0[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Tue Mar 30 14:09:19 2021 +0200
+
+    update CCache.cmake to 1.2.3 (#117)
+
+[33mcommit b59cb2dd7d5f87d1d5e88a92eee3e04e48a9ceb3[m
+Author: Dale Lukas Peterson <hazelnusse@gmail.com>
+Date:   Mon Mar 29 03:33:23 2021 -0700
+
+    Update Ccache.cmake and cmake-scripts (#116)
+
+[33mcommit eef512f3f5f664a5713cfc8e02d884e4aae8c41d[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Fri Mar 26 17:07:37 2021 +0100
+
+    remove CPMFindPackage from the readme (#115)
+
+[33mcommit f6f4e210157d1b8d040c2bce5eee792992c331c1[m
+Author: Dale Lukas Peterson <hazelnusse@gmail.com>
+Date:   Fri Mar 26 09:04:26 2021 -0700
+
+    Update CPM.cmake to v0.32.0 (#114)
+
+[33mcommit eb6ed2cafe4d7080e4b7fbd75a8a84ecad4e2477[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Thu Mar 25 11:38:37 2021 +0100
+
+    update cxxopts (#113)
+
+[33mcommit 2df9ff4cc0b01b51a8144c668f0fd5cec2d8dbd4[m[33m ([m[1;33mtag: v0.17.2[m[33m)[m
+Author: Dale Lukas Peterson <hazelnusse@gmail.com>
+Date:   Mon Mar 22 01:09:15 2021 -0700
+
+    Fix tools.cmake include of cmake-scripts (#111)
+
+[33mcommit 9e54d3ce9aa7c89c74582aae5189e452ad3910d6[m
+Author: Dale Lukas Peterson <hazelnusse@gmail.com>
+Date:   Sun Mar 21 13:17:43 2021 -0700
+
+    Make Greeter link privately to fmt (#109)
+    
+    Greeter depends on fmt only in it's implementation file, therefore this
+    dependency can be private.
+
+[33mcommit 6132c67bd2381380add7d700e0f9678128539889[m
+Author: Dale Lukas Peterson <hazelnusse@gmail.com>
+Date:   Sat Mar 20 13:05:42 2021 -0700
+
+    Update README.md to use -S/-B per `cmake --help` (#108)
+    
+    -S and -B were added in CMake 3.13. `cmake -Hsource_dir` is undocumented
+    and `cmake -H` is documented to show the cmake help message. This change
+    should help newcomers better understand the cmake invocations presented
+    in the README.md. It also adds the space between the option and the
+    argument, which is purely stylistic but is consistent with the cmake
+    documentation.
+
+[33mcommit 4c2a2a9e1dc058ff67a86cf22dbc9db80df5cc1a[m[33m ([m[1;33mtag: v0.17.1[m[33m)[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Sat Mar 20 19:07:14 2021 +0100
+
+    use correct m.css source directory variable. fixes #105. (#106)
+
+[33mcommit 4212173c2fed1703f1e68a7585c074fa55578be0[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Tue Mar 2 20:32:07 2021 +0100
+
+    formatting updates (#95)
+
+[33mcommit ced140e2f60949feb9ecabbf65d7ad30244d6329[m
+Author: Claus Klein <claus.klein@arcormail.de>
+Date:   Tue Mar 2 20:20:49 2021 +0100
+
+    disable CXXOPTS_BUILD_TESTS (#91)
+    
+    update CPM verstion too
+
+[33mcommit 0b21db1022525fb6a553129da337f6128bc6caaf[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Mon Mar 1 21:55:52 2021 +0100
+
+    adapt shorthand syntax in other dependencies (#88)
+
+[33mcommit 27c17d63cf16a0d0d1f5b19649ff6a40b1204ae3[m[33m ([m[1;33mtag: v0.17.0[m[33m)[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Mon Feb 22 21:55:02 2021 +0100
+
+    update CPM.cmake and use new shorthand syntax (#87)
+
+[33mcommit 573663dc15b60907873b441bea81cc7815beb752[m
+Author: nerrons <coniinedieu@gmail.com>
+Date:   Fri Feb 19 16:48:01 2021 +0800
+
+    Update README.md about changing project name (#84)
+    
+    * Update README.md about changing project name
+    
+    * Update README.md
+    
+    * Update README.md
+    
+    Co-authored-by: Lars Melchior <TheLartians@users.noreply.github.com>
+    
+    * Update README.md
+    
+    Co-authored-by: Lars Melchior <TheLartians@users.noreply.github.com>
+    
+    Co-authored-by: Lars Melchior <TheLartians@users.noreply.github.com>
+
+[33mcommit 2db60f2ccb0decd0da9edd7f39aefce4284e89b2[m
+Author: Claus Klein <claus.klein.sha@googlemail.com>
+Date:   Fri Feb 19 09:46:11 2021 +0100
+
+    Feature/extend build dependency (#80)
+    
+    * add build time dependency to static lib
+    
+    the header only fmt lib is used to show this
+    
+    * use add_test() and add a warning why
+    
+    doctest_discover_tests() is only availabe if doctest is not imported with
+    find_packag()
+    
+    * cmake-format file
+    
+    * fix missed comment
+    
+    * back to version 1.0
+    
+    respect most review comments
+    
+    * fix typo
+    
+    * update used CMP package versions
+    
+    * respect most review comments
+    
+    no default cxx language settings
+    install fmt
+    link against fmt::fmt
+    export dependency too if not needed
+    ...
+    
+    * use generic expression as recommended
+    
+    * Update CMakeLists.txt
+    
+    Co-authored-by: Lars Melchior <TheLartians@users.noreply.github.com>
+    
+    * changes acording review comments
+    
+    update to current PackageProject version 1.5.0 too
+    
+    * Update CMakeLists.txt
+    
+    Co-authored-by: Lars Melchior <TheLartians@users.noreply.github.com>
+    
+    * respect review comment
+    
+    remove NOLINT comment
+    
+    * back to begining
+    
+    needs to use doctest cmake modules ...
+    it is not my idea!
+    
+    Co-authored-by: Lars Melchior <TheLartians@users.noreply.github.com>
+
+[33mcommit b58e0717f4a60274e5bdbaa32054cdd738933369[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Thu Jan 21 10:16:01 2021 +0100
+
+    Merge envs in workflows (#74)
+    
+    * also use cache in install test
+    
+    * merge envs
+
+[33mcommit db49d07ca129dac43d4c3fd5d5c5a0e1dd6e3d63[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Wed Jan 20 19:44:04 2021 +0100
+
+    update actions/checkout to v2 (#73)
+
+[33mcommit dd055e846caa2416c1113941abf8660a95ed50ec[m[33m ([m[1;33mtag: v0.16.1[m[33m)[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Wed Jan 20 19:11:38 2021 +0100
+
+    use correct workflow dependent key (#72)
+
+[33mcommit bd2b4aba5f63d73f42321ad1561b36a1a964c7f5[m[33m ([m[1;33mtag: v0.16.0[m[33m)[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Wed Jan 20 19:03:12 2021 +0100
+
+    add cpm_modules to gitignore (#71)
+
+[33mcommit 8ba41ae49cfb126712a8d42145b2b03a588a0c64[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Wed Jan 20 19:00:20 2021 +0100
+
+    Update CPM.cmake and cache dependencies in workflows (#70)
+    
+    * update CPM.cmake to 0.28.0
+    
+    * cache CPM.cmake dependencies
+    
+    * create modules directory if it doesn't exist on windows
+    
+    * experiment with env variable
+    
+    * experiment 2
+    
+    * experiment 3
+    
+    * use env for all workflows
+    
+    * make cache keys OS dependent
+    
+    * replace env.GITHUB_ with github.workspace
+    
+    * format workflow files
+    
+    * update cache key
+    
+    * use unique key for each workflow
+
+[33mcommit 8dc50e5294ac1d1c0d580c9b35327b9b47c6f3b2[m[33m ([m[1;33mtag: v0.15.0[m[33m)[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Fri Dec 18 19:36:44 2020 +0100
+
+    use namespaced target (#67)
+    
+    * use namespaced target
+    
+    * update .cmake-format for PackageProject.cmake 1.4
+
+[33mcommit eadea97fe49a29ba5566ad592f17bb04de79981c[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Tue Nov 10 13:20:49 2020 +0100
+
+    set CMAKE_BUILD_TYPE via configuration argument, closes #65 (#66)
+
+[33mcommit 50fcbccb579ebc21d8cbfabfdef3b8a36410e0dd[m[33m ([m[1;33mtag: v0.14.2[m[33m)[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Mon Nov 9 12:21:18 2020 +0100
+
+    use official m.css repo (#64)
+
+[33mcommit ed4ff7833a88ba5a7576958eb45cf6462cf2a69c[m
+Author: friendlyanon <1736896+friendlyanon@users.noreply.github.com>
+Date:   Wed Sep 2 16:55:28 2020 +0200
+
+    Update Ccache.cmake for POSIX compliance (#60)
+    
+    Co-authored-by: friendlyanon <friendlyanon@users.noreply.github.com>
+
+[33mcommit c4fd7dc67f35c0eec87193ae0ef464a5c665d95f[m[33m ([m[1;33mtag: v0.14.1[m[33m)[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Wed Sep 2 12:52:14 2020 +0200
+
+    import tools in all subproject. fixes #57. (#59)
+
+[33mcommit e7af9b28c267e7abf5c9ee1028a4acef8bfa044e[m[33m ([m[1;33mtag: v0.14[m[33m)[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Thu Aug 20 10:24:18 2020 +0200
+
+    add all subproject by default (#56)
+
+[33mcommit 218eb2270c0ffc50808f07838b313938368de7b6[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Thu Aug 20 09:11:00 2020 +0200
+
+    Download cpm.cmake on-demand and lock cmake-format version (#55)
+    
+    * download cpm.cmake on-demand
+    
+    * apply clang-format
+    
+    * use pip3 and version lock cmake-format
+
+[33mcommit 866ae707e526d068efaf684076069303957bd97f[m[33m ([m[1;33mtag: v0.13[m[33m)[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Tue Aug 11 11:10:01 2020 +0200
+
+    Enable cmake formatting (#53)
+    
+    * enable cmake formatting
+    
+    * update style check workflow
+    
+    * update readme
+    
+    * update wording
+
+[33mcommit 4e87a9410afe522954fb2bb935c681a8f689e897[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Tue Aug 4 13:40:19 2020 +0200
+
+    update dependencies (#52)
+
+[33mcommit 082aa0c7df1a53cd6bd3928bc82eef1ffec2e65e[m[33m ([m[1;33mtag: v0.12.1[m[33m)[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Wed Jul 29 13:08:17 2020 +0200
+
+    use pip3 for doc dependencies (#51)
+
+[33mcommit 4bcf72420e8c8dc78e304c1aa024e3bfa1ef2e92[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Wed Jul 29 12:58:19 2020 +0200
+
+    add missing dependencies for m.css (#50)
+
+[33mcommit 0f7ae8a3b79e6920786ba3f053e62a68d934b1f8[m
+Author: Krishna Chaitanya <bkchaitan94@gmail.com>
+Date:   Wed Jul 29 16:16:13 2020 +0530
+
+    Use m.css for generating doxygen docs (#49)
+    
+    * Use m.css for generating doxygen docs
+    
+    * pass CMake variables to Doxygen
+    
+    * Setup config for Pages section
+    
+    * show not explicitly documented objects
+    
+    * update patch comment
+    
+    * update comment on M_SHOW_UNDOCUMENTED
+    
+    Co-authored-by: Lars Melchior <TheLartians@users.noreply.github.com>
+
+[33mcommit 2f1b5fab76f77ca1a937a9eac63d1484cee627d2[m
+Author: Jeremy Wright <jeremy@quiescent.us>
+Date:   Fri Jun 12 00:36:08 2020 -0700
+
+    Spelling update to CMakeLists.txt (#46)
+
+[33mcommit e48d1c37e5224d89cbaa7a080cb6945078188b62[m[33m ([m[1;33mtag: v0.12[m[33m)[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Wed Jun 3 16:30:12 2020 +0200
+
+    Add note on automatic header generation (#45)
+    
+    * Add note on automatic header generation
+    
+    * Update README.md
+
+[33mcommit 92adf2db25a2b4efec798bd7b521c78bbdba508f[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Wed Jun 3 16:25:44 2020 +0200
+
+    Create version header and update readme (#44)
+    
+    * add note on github pages
+    
+    * add version information to standalone. closes #35.
+    
+    * update version info
+    
+    * move includes into project directory and create version header
+    
+    * fix style
+    
+    * add comment for version header location
+
+[33mcommit 032e506c12910eae8b514d4953f4606ee7533ff8[m[33m ([m[1;33mtag: v0.11-b1[m[33m)[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Wed Jun 3 14:31:53 2020 +0200
+
+    Doxygen support (#43)
+    
+    * init doxygen
+    
+    * fix format
+    
+    * use readme as main file
+    
+    * don't generate LaTeX
+    
+    * automatically use correct project version and update html settings
+    
+    * minify Doxyfile
+    
+    * add documentation
+    
+    * add workflow to publish documentation
+    
+    * remove mac comment
+    
+    * formatting
+    
+    * fix typo
+    
+    * grammar
+
+[33mcommit fa77b5371f585f860be3cc156ab67dda313721e9[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Wed Jun 3 10:38:08 2020 +0200
+
+    update CPM.cmake (#42)
+
+[33mcommit 9ede321e5d3a94aa083996ae13e07aec5c6892fe[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Wed Jun 3 10:29:12 2020 +0200
+
+    Add static analyser support (#41)
+    
+    * add static analyzers
+    
+    * use 'ON/OFF' for Ccache settings
+
+[33mcommit ecc71786e561fb7eda3d1663cc0da7e1a932ebd8[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Wed Apr 29 10:31:10 2020 +0200
+
+    Add note to MiniCppStarter (#37)
+
+[33mcommit 6a5efe38c171fbdf9b1b48c1794e514fcf967c42[m[33m ([m[1;33mtag: v0.10[m[33m)[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Wed Apr 29 10:21:19 2020 +0200
+
+    Only apply tools for top-level directory (#36)
+    
+    * update CPM.cmake
+    
+    * only apply tools for top-level directory
+
+[33mcommit e3620457190c3e14fc84ccf53b5e1c81c9166af7[m
+Author: Aaron Robert <RobertIndie@outlook.com>
+Date:   Sun Apr 26 22:40:59 2020 +0800
+
+    docs: fix typos. (#34)
+
+[33mcommit 363bf94ac112a6a57e386af5f3dd693ee461b4e5[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Sat Apr 25 00:29:27 2020 +0200
+
+    only run actions for master branch (#33)
+
+[33mcommit cefd3fb80e02afb8a7b36556fb41dde51a314b22[m
+Author: Cvelth <Cvelth.mail@gmail.com>
+Date:   Fri Apr 24 13:20:42 2020 +0300
+
+    DOCTEST_CONFIG_USE_STD_HEADERS in MSVC++ (#30)
+    
+    * replace <sstream> with <ostream>
+    
+    * Use provided by doctest macro instead of explicit include (#1)
+    
+    * dEfine  `DOCTEST_CONFIG_USE_STD_HEADERS` globally
+
+[33mcommit 956c2f09b6d46e193777e4ef8f1029d6e7c2d96e[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Fri Apr 24 11:10:37 2020 +0200
+
+    enable local actions for pull requests (#32)
+
+[33mcommit 716a30d90bed299fdeb919a3d98f26382ade9010[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Thu Apr 23 12:04:02 2020 +0200
+
+    Update Format.cmake (#29)
+    
+    Now uses `find_program` to search for `clang-format`.
+
+[33mcommit 72561b1e15b0e69044f3bdb037e253274dbc860d[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Wed Apr 22 17:07:04 2020 +0200
+
+    Update Format.cmake (windows and out of source build support) (#28)
+    
+    * update Format.cmake
+    
+    * update Format.cmake
+
+[33mcommit f3e6445b6735e2f9172a949556268094178ceae3[m[33m ([m[1;33mtag: v0.9[m[33m)[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Tue Apr 21 12:00:13 2020 +0200
+
+    add codecov.yaml and update coverage flags (#26)
+
+[33mcommit 918af6938366a388f1127108cd2ab92692ae6134[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Tue Apr 21 01:55:23 2020 +0200
+
+    update packageProject.cmake (bugfix) (#25)
+
+[33mcommit d21ff2d02c9e73bb780d0b48046a7ae44d893b61[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Tue Apr 21 01:11:23 2020 +0200
+
+    update package project (#24)
+
+[33mcommit 407dd2407d2b880660c24b3c1cab88cb67dafddf[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Mon Apr 20 23:13:12 2020 +0200
+
+    Update README.md (#23)
+
+[33mcommit e1c632bf78e9394069a0e19b81d9dccabe01bbf4[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Mon Apr 20 09:33:16 2020 +0200
+
+    update section on including additional projects (#22)
+
+[33mcommit 09d3041f81526aea348827cc1e7779f2fd1fd997[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Fri Apr 17 14:23:40 2020 +0200
+
+    make standalone windows compatible (#20)
+    
+    Remove warning flags from standalone target as they only work for clang, gcc compilers
+
+[33mcommit f86f3a28d6064ca4c67c3a7d203f23aad3e25d9d[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Fri Apr 17 11:31:51 2020 +0200
+
+    Typos and additional links (#19)
+
+[33mcommit 581612e44fcb83eb292f713ef6de35f7ec7d1bfc[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Thu Apr 16 16:06:12 2020 +0200
+
+    Add a logo (#17)
+
+[33mcommit 6986c26f9dbcf6091b32068bc338cbb63ab1b915[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Thu Apr 16 14:09:27 2020 +0200
+
+    Add link about modern CMake practices (#16)
+
+[33mcommit cec2e8cf4dda5e39032b1a974711f74322d24c7e[m[33m ([m[1;33mtag: v0.8[m[33m)[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Thu Apr 16 13:01:52 2020 +0200
+
+    Add tools.cmake (#14)
+    
+    * add sanitizer support. closes #13.
+    
+    * add comment
+    
+    * add tools.cmake
+    
+    * document tools
+    
+    * cleanup
+    
+    * add tools to feature list
+
+[33mcommit 62469ec741495550fa2f6af0c2d79ea2529ec0f4[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Thu Apr 16 11:01:48 2020 +0200
+
+    Change LICENSE to unlicense (#15)
+
+[33mcommit e68141bfd8bdbff800393d390a1a388e821fa261[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Wed Apr 15 13:53:02 2020 +0200
+
+    Update FAQ (#12)
+    
+    * use quotation-style FAQ
+    
+    * add section on removing standalone
+
+[33mcommit f371ebfb8688de0ffce6049e848ee5d2c8d8b016[m[33m ([m[1;33mtag: v0.7[m[33m)[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Wed Apr 15 09:21:48 2020 +0200
+
+    treat warnings as errors on msvc as well (#11)
+
+[33mcommit a4881dda8b4c3d9e92ebd5a895d72838f28f509c[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Wed Apr 15 09:12:12 2020 +0200
+
+    enforce standards conformance on MSVC and fix warning flags (#10)
+    
+    * enforce standards conformance on MSVC
+    
+    * add \W4 flag for test compilation
+    
+    * enable compiler warnings for the library target when building tests
+    
+    * update note on testing frameworks
+    
+    * turns out only clang understands strongly typed enums
+
+[33mcommit a2a66741018b60aef779542ec9ddbb2bf58247d2[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Tue Apr 14 17:15:51 2020 +0200
+
+    add paragraph about the evilness of conditional includes (#9)
+
+[33mcommit 6808aaf01cf5bbc6e1955c4d44fdbe5ba05e2e90[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Tue Apr 14 17:11:54 2020 +0200
+
+    Add LICENSE (#8)
+    
+    * Create LICENSE
+    
+    * add readme note about license
+
+[33mcommit 4c756a78f3a3ddf0e531681df15911d9119c1e9c[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Tue Apr 14 17:11:41 2020 +0200
+
+    use doctest_discover_tests to find individual tests (#7)
+
+[33mcommit adf2801be6485f601371c653c82856a48217f941[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Tue Apr 14 15:46:15 2020 +0200
+
+    small readme and cmake cleanup (#6)
+    
+    * small readme and cmake cleanup
+    
+    * wording
+
+[33mcommit 23abf01c55c4bd1131a6341437e4219110d65277[m[33m ([m[1;33mtag: v0.6[m[33m)[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Tue Apr 14 14:56:32 2020 +0200
+
+    Add CONFIGURE_DEPENDS flag to globs and cleanup (#5)
+    
+    * join comments
+    
+    * join target properties
+    
+    * add empty lines
+    
+    * update readme
+    
+    * add CONFIGURE_DEPENDS to glob sources
+    
+    * update comment about glob
+    
+    * update comment about removing unused files
+    
+    * update glob comment in the main CMakeLists
+
+[33mcommit 24aa8560dba2108a19c185347bc89fcf5d9bc613[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Tue Apr 14 14:21:46 2020 +0200
+
+    fix grammar mistakes (#4)
+
+[33mcommit a68c697c09b31dd4f98c4550433af59ac1fe4b2c[m[33m ([m[1;33mtag: v0.5[m[33m)[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Tue Apr 14 14:05:36 2020 +0200
+
+    Run CI builds with parallel flags (#3)
+    
+    * Run CI builds with parallel flags
+    
+    * Ninja is unavailable. Fallback to -j4
+    
+    * Update project name in readme
+
+[33mcommit 1dc64084ebd3200627beec25875ff969de42184d[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Tue Apr 14 13:59:38 2020 +0200
+
+    Add optional standalone executable directory (#2)
+    
+    * add standalone executable
+    
+    * update readme
+    
+    * add standalone workflow
+    
+    * fix path
+
+[33mcommit ad1f00676279dbc030201a092794638b7369e3da[m[33m ([m[1;33mtag: v0.4[m[33m)[m
+Merge: 9d8879e df111c1
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Tue Apr 14 12:52:35 2020 +0200
+
+    Merge pull request #1 from TheLartians/external-packaging
+    
+    add PackageProject.cmake as a CPM dependency
+
+[33mcommit df111c1104869a08fb17acb7ec25cfa6209025be[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Tue Apr 14 12:49:34 2020 +0200
+
+    replace example dependency with PackageProject.cmake
+
+[33mcommit 5f3c39b657b20f42018d5abd572c207c0a471c93[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Tue Apr 14 12:08:30 2020 +0200
+
+    add PackageProject.cmake as a CPM dependency
+
+[33mcommit 7c03ec71eaeb7090f9d6645fbaf8a89a4c8232f4[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Tue Apr 14 11:28:33 2020 +0200
+
+    typo
+
+[33mcommit 9d8879ed8807c49106dde5e65de8044311660648[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Tue Apr 14 11:23:08 2020 +0200
+
+    move packaging to extra file
+
+[33mcommit bf392d6ae3f342f03cb852f8a87648933140e738[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Tue Apr 14 11:13:24 2020 +0200
+
+    adjust build include path and set install build type to release
+
+[33mcommit c8fec7d575ef420bde1f333b4f9e8845222649fe[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Tue Apr 14 11:10:28 2020 +0200
+
+    install into version-specific dirs again
+
+[33mcommit 991d397433cc5815866db45bad2f7c39ca80fade[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Tue Apr 14 11:01:15 2020 +0200
+
+    revert install path and set find_package in tests to REQUIRED
+
+[33mcommit 90842181926d00bcdfd2e26060b4a4af8a66b610[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Tue Apr 14 10:34:35 2020 +0200
+
+    install targets to version-specific locations
+
+[33mcommit 3698cc0a3acb891694e42c31da5ec57e3c75a6c8[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Tue Apr 14 10:23:51 2020 +0200
+
+    add CPack info to FAQ
+
+[33mcommit c8cee5ff2e4dde3c05e43664a74cb56ed5ee8057[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Tue Apr 14 09:43:09 2020 +0200
+
+    update readme
+
+[33mcommit a982e0b72ce02b5e5554a75e708496a799ff7ea6[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Tue Apr 14 09:39:08 2020 +0200
+
+    update CPM
+
+[33mcommit 88a798a3d8c1a1bd2384cd398283b60e832ad9e1[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Mon Apr 13 21:11:36 2020 +0200
+
+    Use correct cmake_minimum_required version
+
+[33mcommit 223c04146a04c8a0b15b765e701dc7ac03c6142f[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Mon Apr 13 20:12:41 2020 +0200
+
+    update badges urls
+
+[33mcommit 326f4c64d5a18728b83dce16d5d5eceafca8ad85[m[33m ([m[1;33mtag: v0.3[m[33m)[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Mon Apr 13 19:59:59 2020 +0200
+
+    update readme
+
+[33mcommit 6dacddb28b55b9bc63b9eca7cb8f5c54ddc20dcb[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Mon Apr 13 19:53:57 2020 +0200
+
+    use secret codecov token
+
+[33mcommit 9f636f40c326d31f842996bfc2b5ec74ec7268b2[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Mon Apr 13 18:51:12 2020 +0200
+
+    trigger github workflows
+
+[33mcommit 83d0e6e7cc345d20b401f82ad0c478ffa60e5c5a[m[33m ([m[1;33mtag: v0.2[m[33m)[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Mon Apr 13 18:16:16 2020 +0200
+
+    track coverage in the actual project
+
+[33mcommit c2943ec5512f6d7602fcdd56c47d975fec3f8b6e[m[33m ([m[1;33mtag: v0.1[m[33m)[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Mon Apr 13 18:12:09 2020 +0200
+
+    Update README.md
+
+[33mcommit 27258409264eacec94bbfc5e3b40400cd336a637[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Mon Apr 13 18:04:03 2020 +0200
+
+    add coverage info
+
+[33mcommit ab114c5408a8415b917b599a92544aae1b202246[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Mon Apr 13 17:59:53 2020 +0200
+
+    add coverage info to readme
+
+[33mcommit e9f7defe057b3551d43e5e9f57ac77a6b39c36bf[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Mon Apr 13 17:54:25 2020 +0200
+
+    fix badges
+
+[33mcommit 59101ee391db6ff1acbcf384c4ab7d8e84e4c75d[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Mon Apr 13 17:53:33 2020 +0200
+
+    add badge
+
+[33mcommit 47b2c947e524e6cba31b865e9217ea4e24c29fe4[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Mon Apr 13 17:49:02 2020 +0200
+
+    add coverage step
+
+[33mcommit 00b97f150b5b2e51feb52462bbf18b91fa07a501[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Mon Apr 13 17:35:18 2020 +0200
+
+    add badge
+
+[33mcommit 578bf1e83f31df93e52bc5982334552624038936[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Mon Apr 13 17:34:05 2020 +0200
+
+    use sudo to install
+
+[33mcommit de74af1341ce9abf7a24f49fd0e2718f676e8cb7[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Mon Apr 13 17:31:10 2020 +0200
+
+    build before install
+
+[33mcommit b0384f889ad107a940d0593a70479bb15323db48[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Mon Apr 13 17:30:09 2020 +0200
+
+    add install test
+
+[33mcommit c2d7dff1a8c02bf67c6523f6af0a52356d389cd3[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Mon Apr 13 17:06:50 2020 +0200
+
+    add Q&A section to readme
+
+[33mcommit 3507aa0a218b9ace26b1b122a607ca8d22c11a22[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Mon Apr 13 17:00:37 2020 +0200
+
+    rename variable
+
+[33mcommit 8a50497b1946b6ca7a81190586c2d5beab8fd5c4[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Sat Apr 11 19:40:25 2020 +0200
+
+    add note for executables
+
+[33mcommit cd3cfca47ebb32e325e1a85305aa26a009ac6535[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Sat Apr 11 19:36:36 2020 +0200
+
+    Update README.md
+
+[33mcommit e40356919cd64e464d9196cb6002f9fa9c60a21e[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Sat Apr 11 13:12:45 2020 +0200
+
+    Wording
+
+[33mcommit 532a9b7abee8847434f4123dd1c3ce399ec4c9b5[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Sat Apr 11 13:08:59 2020 +0200
+
+    document sstream inclusion
+
+[33mcommit 6f46945151c1fa6fd1ef3a5ab66200f89365e7e5[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Sat Apr 11 12:59:41 2020 +0200
+
+    is sstream really always required?
+
+[33mcommit 812d740b4d88f48b051b14765cbd32f158be70c2[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Sat Apr 11 12:55:57 2020 +0200
+
+    seriously?!
+
+[33mcommit 75e8f650ca73a8af2417f00fee7dfdd578f4d778[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Sat Apr 11 12:52:55 2020 +0200
+
+    do we need to include sstream to concat strings in MSVC
+
+[33mcommit 9df557c9511ccf75fa23f27fb4ea9daea0948fae[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Sat Apr 11 12:46:46 2020 +0200
+
+    silence MSVC enum warning
+
+[33mcommit 9a5f50f95cbcdd037374e000a500ba689187e722[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Sat Apr 11 12:37:35 2020 +0200
+
+    fix tests
+
+[33mcommit 45d1ec8ba9142fea5a192150bfcfa0be213bf3aa[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Sat Apr 11 12:35:55 2020 +0200
+
+    fix workflows
+
+[33mcommit c94580f25c28edd751b846b894b27ebae88c931d[m
+Author: Lars Melchior <TheLartians@users.noreply.github.com>
+Date:   Sat Apr 11 12:31:08 2020 +0200
+
+    init
